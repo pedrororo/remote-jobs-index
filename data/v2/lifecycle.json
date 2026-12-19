@@ -1,0 +1,702 @@
+{
+ "generated_at": "2026-12-19T08:59:00+00:00",
+ "source": "duckdb",
+ "as_of": "2026-12-19",
+ "daily": [
+  {
+   "date": "2026-10-22",
+   "opened": 12608,
+   "opened_new_sources": 100880,
+   "closed": 0,
+   "reopened": 319
+  },
+  {
+   "date": "2026-10-23",
+   "opened": 8712,
+   "opened_new_sources": 2916,
+   "closed": 0,
+   "reopened": 171
+  },
+  {
+   "date": "2026-10-24",
+   "opened": 4797,
+   "opened_new_sources": 35138,
+   "closed": 12497,
+   "reopened": 165
+  },
+  {
+   "date": "2026-10-25",
+   "opened": 668,
+   "opened_new_sources": 17,
+   "closed": 7227,
+   "reopened": 16
+  },
+  {
+   "date": "2026-10-26",
+   "opened": 10540,
+   "opened_new_sources": 81361,
+   "closed": 4867,
+   "reopened": 504
+  },
+  {
+   "date": "2026-10-27",
+   "opened": 13264,
+   "opened_new_sources": 101468,
+   "closed": 1559,
+   "reopened": 487
+  },
+  {
+   "date": "2026-10-28",
+   "opened": 16988,
+   "opened_new_sources": 15656,
+   "closed": 10012,
+   "reopened": 533
+  },
+  {
+   "date": "2026-10-29",
+   "opened": 9843,
+   "opened_new_sources": 23703,
+   "closed": 10926,
+   "reopened": 1282
+  },
+  {
+   "date": "2026-10-30",
+   "opened": 11244,
+   "opened_new_sources": 57,
+   "closed": 14982,
+   "reopened": 393
+  },
+  {
+   "date": "2026-10-31",
+   "opened": 11314,
+   "opened_new_sources": 49,
+   "closed": 10160,
+   "reopened": 472
+  },
+  {
+   "date": "2026-11-01",
+   "opened": 1945,
+   "opened_new_sources": 158025,
+   "closed": 14724,
+   "reopened": 66
+  },
+  {
+   "date": "2026-11-02",
+   "opened": 17146,
+   "opened_new_sources": 45774,
+   "closed": 22469,
+   "reopened": 1905
+  },
+  {
+   "date": "2026-11-03",
+   "opened": 24724,
+   "opened_new_sources": 867,
+   "closed": 4241,
+   "reopened": 1914
+  },
+  {
+   "date": "2026-11-04",
+   "opened": 21752,
+   "opened_new_sources": 26002,
+   "closed": 15894,
+   "reopened": 1761
+  },
+  {
+   "date": "2026-11-05",
+   "opened": 3522,
+   "opened_new_sources": 1882,
+   "closed": 16139,
+   "reopened": 242
+  },
+  {
+   "date": "2026-11-06",
+   "opened": 35479,
+   "opened_new_sources": 370,
+   "closed": 29473,
+   "reopened": 3049
+  },
+  {
+   "date": "2026-11-07",
+   "opened": 19276,
+   "opened_new_sources": 37239,
+   "closed": 21830,
+   "reopened": 713
+  },
+  {
+   "date": "2026-11-08",
+   "opened": 794,
+   "opened_new_sources": 8,
+   "closed": 12569,
+   "reopened": 67
+  },
+  {
+   "date": "2026-11-09",
+   "opened": 13797,
+   "opened_new_sources": 197290,
+   "closed": 20135,
+   "reopened": 1475
+  },
+  {
+   "date": "2026-11-10",
+   "opened": 24107,
+   "opened_new_sources": 114622,
+   "closed": 5065,
+   "reopened": 1722
+  },
+  {
+   "date": "2026-11-11",
+   "opened": 34090,
+   "opened_new_sources": 104,
+   "closed": 15090,
+   "reopened": 2289
+  },
+  {
+   "date": "2026-11-12",
+   "opened": 19005,
+   "opened_new_sources": 56228,
+   "closed": 42107,
+   "reopened": 1270
+  },
+  {
+   "date": "2026-11-13",
+   "opened": 27338,
+   "opened_new_sources": 173065,
+   "closed": 17226,
+   "reopened": 1772
+  },
+  {
+   "date": "2026-11-14",
+   "opened": 12942,
+   "opened_new_sources": 33,
+   "closed": 25699,
+   "reopened": 601
+  },
+  {
+   "date": "2026-11-15",
+   "opened": 8693,
+   "opened_new_sources": 38,
+   "closed": 26972,
+   "reopened": 472
+  },
+  {
+   "date": "2026-11-16",
+   "opened": 22350,
+   "opened_new_sources": 42,
+   "closed": 25821,
+   "reopened": 2245
+  },
+  {
+   "date": "2026-11-17",
+   "opened": 32590,
+   "opened_new_sources": 52760,
+   "closed": 2562,
+   "reopened": 2732
+  },
+  {
+   "date": "2026-11-18",
+   "opened": 33329,
+   "opened_new_sources": 48,
+   "closed": 27316,
+   "reopened": 2488
+  },
+  {
+   "date": "2026-11-19",
+   "opened": 34967,
+   "opened_new_sources": 90,
+   "closed": 36441,
+   "reopened": 2555
+  },
+  {
+   "date": "2026-11-20",
+   "opened": 32153,
+   "opened_new_sources": 38,
+   "closed": 53271,
+   "reopened": 2024
+  },
+  {
+   "date": "2026-11-21",
+   "opened": 18095,
+   "opened_new_sources": 7,
+   "closed": 17886,
+   "reopened": 1376
+  },
+  {
+   "date": "2026-11-22",
+   "opened": 3041,
+   "opened_new_sources": 10,
+   "closed": 36484,
+   "reopened": 328
+  },
+  {
+   "date": "2026-11-23",
+   "opened": 27962,
+   "opened_new_sources": 36326,
+   "closed": 21140,
+   "reopened": 3867
+  },
+  {
+   "date": "2026-11-24",
+   "opened": 38988,
+   "opened_new_sources": 24137,
+   "closed": 9962,
+   "reopened": 3645
+  },
+  {
+   "date": "2026-11-25",
+   "opened": 26025,
+   "opened_new_sources": 2355,
+   "closed": 30228,
+   "reopened": 1920
+  },
+  {
+   "date": "2026-11-26",
+   "opened": 26221,
+   "opened_new_sources": 895,
+   "closed": 42277,
+   "reopened": 2093
+  },
+  {
+   "date": "2026-11-27",
+   "opened": 45392,
+   "opened_new_sources": 18709,
+   "closed": 25317,
+   "reopened": 1665
+  },
+  {
+   "date": "2026-11-28",
+   "opened": 8786,
+   "opened_new_sources": 117,
+   "closed": 25430,
+   "reopened": 712
+  },
+  {
+   "date": "2026-11-29",
+   "opened": 2559,
+   "opened_new_sources": 17,
+   "closed": 23646,
+   "reopened": 386
+  },
+  {
+   "date": "2026-11-30",
+   "opened": 4511,
+   "opened_new_sources": 17975,
+   "closed": 14045,
+   "reopened": 771
+  },
+  {
+   "date": "2026-12-01",
+   "opened": 38493,
+   "opened_new_sources": 485,
+   "closed": 7214,
+   "reopened": 4562
+  },
+  {
+   "date": "2026-12-02",
+   "opened": 37397,
+   "opened_new_sources": 507,
+   "closed": 21953,
+   "reopened": 4262
+  },
+  {
+   "date": "2026-12-03",
+   "opened": 39687,
+   "opened_new_sources": 490,
+   "closed": 54617,
+   "reopened": 4840
+  },
+  {
+   "date": "2026-12-04",
+   "opened": 37590,
+   "opened_new_sources": 490,
+   "closed": 37422,
+   "reopened": 4061
+  },
+  {
+   "date": "2026-12-05",
+   "opened": 36124,
+   "opened_new_sources": 27843,
+   "closed": 84568,
+   "reopened": 4759
+  },
+  {
+   "date": "2026-12-06",
+   "opened": 2292,
+   "opened_new_sources": 7971,
+   "closed": 85,
+   "reopened": 219
+  },
+  {
+   "date": "2026-12-07",
+   "opened": 4720,
+   "opened_new_sources": 144,
+   "closed": 37201,
+   "reopened": 657
+  },
+  {
+   "date": "2026-12-08",
+   "opened": 60265,
+   "opened_new_sources": 692,
+   "closed": 7082,
+   "reopened": 7138
+  },
+  {
+   "date": "2026-12-09",
+   "opened": 43791,
+   "opened_new_sources": 449,
+   "closed": 12244,
+   "reopened": 5104
+  },
+  {
+   "date": "2026-12-10",
+   "opened": 39398,
+   "opened_new_sources": 383,
+   "closed": 61863,
+   "reopened": 4189
+  },
+  {
+   "date": "2026-12-11",
+   "opened": 34229,
+   "opened_new_sources": 328,
+   "closed": 6311,
+   "reopened": 3426
+  },
+  {
+   "date": "2026-12-12",
+   "opened": 5495,
+   "opened_new_sources": 101,
+   "closed": 44066,
+   "reopened": 1632
+  },
+  {
+   "date": "2026-12-13",
+   "opened": 2363,
+   "opened_new_sources": 58,
+   "closed": 42557,
+   "reopened": 499
+  },
+  {
+   "date": "2026-12-14",
+   "opened": 1203,
+   "opened_new_sources": 24,
+   "closed": 638,
+   "reopened": 223
+  },
+  {
+   "date": "2026-12-15",
+   "opened": 36902,
+   "opened_new_sources": 336,
+   "closed": 45204,
+   "reopened": 3951
+  },
+  {
+   "date": "2026-12-16",
+   "opened": 58869,
+   "opened_new_sources": 730,
+   "closed": 58671,
+   "reopened": 6995
+  },
+  {
+   "date": "2026-12-17",
+   "opened": 15908,
+   "opened_new_sources": 244,
+   "closed": 466,
+   "reopened": 2813
+  },
+  {
+   "date": "2026-12-18",
+   "opened": 44367,
+   "opened_new_sources": 590,
+   "closed": 63076,
+   "reopened": 5347
+  },
+  {
+   "date": "2026-12-19",
+   "opened": 22415,
+   "opened_new_sources": 221,
+   "closed": 17366,
+   "reopened": 2813
+  }
+ ],
+ "time_to_close": {
+  "all": {
+   "jobs": 1283065,
+   "closed": 514908,
+   "still_open": 768157,
+   "median_days": 28.0,
+   "open_after_7d": 0.796,
+   "open_after_30d": 0.468
+  },
+  "by_category": [
+   {
+    "value": "operations",
+    "jobs": 213334,
+    "closed": 89438,
+    "still_open": 123896,
+    "median_days": 26.0,
+    "open_after_7d": 0.797,
+    "open_after_30d": 0.438
+   },
+   {
+    "value": "healthcare",
+    "jobs": 148602,
+    "closed": 53477,
+    "still_open": 95125,
+    "median_days": 30.0,
+    "open_after_7d": 0.812,
+    "open_after_30d": 0.498
+   },
+   {
+    "value": "other",
+    "jobs": 146963,
+    "closed": 59809,
+    "still_open": 87154,
+    "median_days": 23.0,
+    "open_after_7d": 0.78,
+    "open_after_30d": 0.416
+   },
+   {
+    "value": "engineering",
+    "jobs": 146523,
+    "closed": 52258,
+    "still_open": 94265,
+    "median_days": 33.0,
+    "open_after_7d": 0.816,
+    "open_after_30d": 0.528
+   },
+   {
+    "value": "business_strategy",
+    "jobs": 119795,
+    "closed": 50207,
+    "still_open": 69588,
+    "median_days": 27.0,
+    "open_after_7d": 0.795,
+    "open_after_30d": 0.455
+   },
+   {
+    "value": "sales",
+    "jobs": 109450,
+    "closed": 42641,
+    "still_open": 66809,
+    "median_days": 31.0,
+    "open_after_7d": 0.815,
+    "open_after_30d": 0.51
+   },
+   {
+    "value": "customer_success",
+    "jobs": 67184,
+    "closed": 35364,
+    "still_open": 31820,
+    "median_days": 21.0,
+    "open_after_7d": 0.722,
+    "open_after_30d": 0.304
+   },
+   {
+    "value": "finance",
+    "jobs": 52901,
+    "closed": 22238,
+    "still_open": 30663,
+    "median_days": 27.0,
+    "open_after_7d": 0.807,
+    "open_after_30d": 0.464
+   },
+   {
+    "value": "software_engineering",
+    "jobs": 43948,
+    "closed": 18138,
+    "still_open": 25810,
+    "median_days": 31.0,
+    "open_after_7d": 0.778,
+    "open_after_30d": 0.505
+   },
+   {
+    "value": "data_ai",
+    "jobs": 40803,
+    "closed": 17488,
+    "still_open": 23315,
+    "median_days": 29.0,
+    "open_after_7d": 0.754,
+    "open_after_30d": 0.483
+   },
+   {
+    "value": "product_project",
+    "jobs": 29493,
+    "closed": 11382,
+    "still_open": 18111,
+    "median_days": 32.0,
+    "open_after_7d": 0.798,
+    "open_after_30d": 0.514
+   },
+   {
+    "value": "marketing",
+    "jobs": 26009,
+    "closed": 10862,
+    "still_open": 15147,
+    "median_days": 28.0,
+    "open_after_7d": 0.804,
+    "open_after_30d": 0.453
+   },
+   {
+    "value": "education",
+    "jobs": 23304,
+    "closed": 6835,
+    "still_open": 16469,
+    "median_days": 44.0,
+    "open_after_7d": 0.822,
+    "open_after_30d": 0.569
+   },
+   {
+    "value": "hr_recruiting",
+    "jobs": 17772,
+    "closed": 7319,
+    "still_open": 10453,
+    "median_days": 28.0,
+    "open_after_7d": 0.79,
+    "open_after_30d": 0.469
+   },
+   {
+    "value": "early_career",
+    "jobs": 15675,
+    "closed": 6250,
+    "still_open": 9425,
+    "median_days": 29.0,
+    "open_after_7d": 0.794,
+    "open_after_30d": 0.486
+   },
+   {
+    "value": "design_creative",
+    "jobs": 15608,
+    "closed": 5748,
+    "still_open": 9860,
+    "median_days": 31.0,
+    "open_after_7d": 0.814,
+    "open_after_30d": 0.513
+   },
+   {
+    "value": "devops_cloud",
+    "jobs": 15455,
+    "closed": 5658,
+    "still_open": 9797,
+    "median_days": 36.0,
+    "open_after_7d": 0.809,
+    "open_after_30d": 0.55
+   },
+   {
+    "value": "cybersecurity",
+    "jobs": 14945,
+    "closed": 5691,
+    "still_open": 9254,
+    "median_days": 31.0,
+    "open_after_7d": 0.797,
+    "open_after_30d": 0.515
+   },
+   {
+    "value": "science_research",
+    "jobs": 13105,
+    "closed": 5204,
+    "still_open": 7901,
+    "median_days": 28.0,
+    "open_after_7d": 0.798,
+    "open_after_30d": 0.472
+   },
+   {
+    "value": "legal",
+    "jobs": 12565,
+    "closed": 4895,
+    "still_open": 7670,
+    "median_days": 31.0,
+    "open_after_7d": 0.825,
+    "open_after_30d": 0.506
+   },
+   {
+    "value": "it_support",
+    "jobs": 9078,
+    "closed": 3784,
+    "still_open": 5294,
+    "median_days": 26.0,
+    "open_after_7d": 0.772,
+    "open_after_30d": 0.453
+   },
+   {
+    "value": "languages",
+    "jobs": 553,
+    "closed": 222,
+    "still_open": 331,
+    "median_days": 30.0,
+    "open_after_7d": 0.769,
+    "open_after_30d": 0.491
+   }
+  ],
+  "by_role": [
+   {
+    "value": "other",
+    "jobs": 1136257,
+    "closed": 453142,
+    "still_open": 683115,
+    "median_days": 28.0,
+    "open_after_7d": 0.797,
+    "open_after_30d": 0.461
+   },
+   {
+    "value": "cybersecurity",
+    "jobs": 30018,
+    "closed": 11041,
+    "still_open": 18977,
+    "median_days": 33.0,
+    "open_after_7d": 0.8,
+    "open_after_30d": 0.531
+   },
+   {
+    "value": "software_engineering",
+    "jobs": 28686,
+    "closed": 12150,
+    "still_open": 16536,
+    "median_days": 30.0,
+    "open_after_7d": 0.774,
+    "open_after_30d": 0.484
+   },
+   {
+    "value": "data_engineering",
+    "jobs": 25238,
+    "closed": 10033,
+    "still_open": 15205,
+    "median_days": 32.0,
+    "open_after_7d": 0.784,
+    "open_after_30d": 0.524
+   },
+   {
+    "value": "data_science",
+    "jobs": 18821,
+    "closed": 7241,
+    "still_open": 11580,
+    "median_days": 34.0,
+    "open_after_7d": 0.788,
+    "open_after_30d": 0.54
+   },
+   {
+    "value": "devops_platform",
+    "jobs": 16282,
+    "closed": 6536,
+    "still_open": 9746,
+    "median_days": 31.0,
+    "open_after_7d": 0.787,
+    "open_after_30d": 0.509
+   },
+   {
+    "value": "sales_development",
+    "jobs": 14438,
+    "closed": 5187,
+    "still_open": 9251,
+    "median_days": 33.0,
+    "open_after_7d": 0.82,
+    "open_after_30d": 0.541
+   }
+  ]
+ },
+ "quality": {
+  "run_at": "2026-12-19T06:19:38Z",
+  "sources": 27,
+  "sources_ok": 27,
+  "errors": 0,
+  "warnings": 0
+ }
+}

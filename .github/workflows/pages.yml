@@ -1,0 +1,48 @@
+# Deploys this repo to GitHub Pages. It lives in the pipeline repo
+# (site/.github/workflows/pages.yml) and is copied here on every publish.
+# The branch deploy ("deploy from a branch") stops after a fixed 10 minutes,
+# which the site outgrew; this deploy's timeout can be set.
+name: Deploy Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Each publish is a fresh commit with the whole site, so only the newest counts.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+# Upload and deploy run as two jobs (GitHub's own Pages layout). In one job the
+# deploy step asked for the artifact a fraction of a second after the upload
+# finished and GitHub did not list it yet ("No artifacts named github-pages"),
+# which failed the 2026-12-06 and 2026-12-08 deploys.
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          # GitHub caps this at 10 minutes; a higher value only logs a warning.
+          timeout: 600000
